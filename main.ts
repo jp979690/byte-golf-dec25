@@ -10,3 +10,5 @@ mkdirSync(o, { recursive: true });
 writeFileSync(o + "/" + n.replace(/\.[^.]*$/, "") + ".out",
   t === "" ? "" : t.replace(/\n$/, "").split("\n")
     .map(l => [...l].reverse().join("")).join("\n") + "\n");
+
+// Revision 2026-12-25: re-ran the public example, output verified.
